@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#146ef5" />
+    <meta name="description" content="HireLens - a job portal that shows you exactly how well you fit every role, and why." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>HireLens - See your fit before you apply</title>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("hirelens_theme");
+          if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
